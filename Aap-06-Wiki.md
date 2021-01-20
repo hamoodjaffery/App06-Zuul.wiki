@@ -58,4 +58,8 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Make it a multi-player game.
+2. Add different rooms to make the game more enjoyable.
+3. Giving this game a proper graphical interface.
+4. Add some graphics (3D).
+5. Game scenario should be improve by adding more items and more health loss and more challenging. 
