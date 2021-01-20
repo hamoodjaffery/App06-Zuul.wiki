@@ -2,7 +2,7 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
+*Welcome to the world of Hidden Treasure. The hidden treasure is a simple & text-based adventure game.* 
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
