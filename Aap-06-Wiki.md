@@ -40,8 +40,8 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from outside  | "Go South" from outside | Enter the Lab | Enter the Lab  | It worked |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 01 | South from outside  | "Go South" | Enter the Lab | Enter the Lab  | It worked |    
+| 02 | South from lab | Go South |  enter Hidden room | enter hidden room | It worked |
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
